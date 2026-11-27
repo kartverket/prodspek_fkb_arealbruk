@@ -1,13 +1,13 @@
 :datasett: FKB-Arealbruk
 :versjon: 5.1
 :skjemaversjon: 5.1
-:publisert: 2026-10-06
+:publisert: 2026-12-01
 :metadata-url: https://kartkatalog.geonorge.no/metadata/fkb-arealbruk/87b31015-a3de-4540-9b8b-cb1bf4e1cb3a
 :versjon-forrige: 5.0.2
 :versjon-erstattet-av: 5.1
 :underversjon: 2027-01-01
 :underversjon-forrige: 2022-01-01
-:dokumentstatus: 2
+:dokumentstatus: 1
 // All informasjon i hode over denne linja må fylles ut for hvert datasett. 
 include::../felles_prodspek/filhode.adoc[]
 

@@ -7,7 +7,7 @@
 :versjon-erstattet-av: 5.1
 :underversjon: 2027-01-01
 :underversjon-forrige: 2022-01-01
-:reginst-dato: 2027-01-01
+:reginst-navn: registreringsinstruks-fotogrammetrisk-fkb-arealbruk
 :dokumentstatus: 1
 // All informasjon i hode over denne linja må fylles ut for hvert datasett. 
 include::../felles_prodspek/filhode.adoc[]
@@ -16,7 +16,7 @@ include::../felles_prodspek/filhode.adoc[]
 == Innledning, historikk og endringslogg
 
 === Innledning
-FKB-Lufthavn er en FKB-produktspesifikasjon. Det innebærer at beskrivelsene og kravene som er definert i FKB Generell del <<FKB>> gjelder for denne produktspesifikasjonen.
+{datasett} er en FKB-produktspesifikasjon. Det innebærer at beskrivelsene og kravene som er definert i FKB Generell del <<FKB>> gjelder for denne produktspesifikasjonen.
 
 FKB-Arealbruk beskriver den fysiske bruken av et areal. Datasettet er ikke heldekkende. 
 
@@ -25,7 +25,7 @@ Arealplandata (kommuneplaner, reguleringsplaner osv.) viser juridiske bestemmels
 FKB-Arealbruk er viser altså en tredje type kartlegging av et areal der det fokuseres på den fysiske bruken av et geografisk område uavhengig av jordas produksjonsevne eller hva området er planlagt/bestemt brukt til. 
 Eksempl på dette kan være et utbyggingsområde som i FKB-Arealbruk vil kodes som et anleggsområde, uavhengig av om dette arealstykke egner seg som fulldyrka areal og hva området er regulert til i plandataene. 
 
-Mye av detaljinformasjonen om registrering av de ulike objekttypene i FKB er samlet i egne Fotogrammetriske registreringsinstrukser. 
+Detaljinformasjon om registrering av de ulike objekttypene i {datasett} er samlet i en {reginstr-url}[fotogrammetrisk registreringsinstruks]. 
 
 Denne produktspesifikasjonen er utarbeidet iht. SOSI produktspesifikasjoner – Krav og godkjenning 5.0 <<SOSI-KRAV>>. 
 UML-modellen som ligger til grunn for innhold i diagrammene og dokumentasjon i kap. 5, følger reglene i SOSI Regler for UML-modellering, versjon 5.1 <<SOSI-UML>>. 
